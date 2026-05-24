@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "CAT Calculator",
+  "description": "Use a floating CAT-style calculator on any website.",
+  "version": "1.0.0",
+  "action": {
+    "default_title": "Toggle CAT Calculator"
+  },
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "background": {
+    "service_worker": "service-worker.js"
+  }
+}
